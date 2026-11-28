@@ -7,6 +7,8 @@
   
 - my-blog: https://lipiston.top/
 
+- 什么都不是很懂
+
 ## GitHub 统计
 
 [![LIPiston's GitHub stats](https://github-readme-stats.vercel.app/api?username=LIPiston)](https://github.com/LIPiston)
