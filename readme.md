@@ -22,5 +22,3 @@
 - [修复webview2的路径错误导致的并行配置问题](https://lipiston.top/posts/default/fix-webview2-path-error-parallel-configuration) - 2026-09-25
 <!-- BLOG-POST-LIST:END -->
 
-<br/>  
-<img width="1734" height="1207" alt="image" src="https://github.com/user-attachments/assets/023c3f8c-12c2-4d3e-89f3-99cf8c1ca38d" />
