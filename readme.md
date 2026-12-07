@@ -36,11 +36,11 @@ lipiston@archlinux ~ ❯ fastfetch
 ## 最近博客动态
 
 <!-- BLOG-POST-LIST:START -->
+- [记录 2026 年第 340 天](https://lipiston.top/notes/5) - 2026-12-05
 - [我的harness挑选经历](https://lipiston.top/posts/default/my-harness-choice) - 2026-11-13
 - [记录 2026 年第 284 天](https://lipiston.top/notes/4) - 2026-10-10
 - [记录 2026 年第 272 天](https://lipiston.top/notes/3) - 2026-09-29
 - [博客优化记录：使用 Cloudflare访问规则 加速博客访问](https://lipiston.top/posts/default/blog-optimization-cloudflare-access-rules-accelerate) - 2026-09-25
-- [修复webview2的路径错误导致的并行配置问题](https://lipiston.top/posts/default/fix-webview2-path-error-parallel-configuration) - 2026-09-25
 <!-- BLOG-POST-LIST:END -->
 
 ## 统计
