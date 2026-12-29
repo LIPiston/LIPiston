@@ -16,7 +16,7 @@ lipiston@archlinux ~ ❯ fastfetch
                  .o+`                    ------------------
                 `ooo/                    OS: Arch Linux x86_64
                `+oooo:                   Kernel: Linux 7.3.6-arch1-2
-              `+oooooo:                  WM: labwc (Wayland)
+              `+oooooo:                  WM: niri (Wayland)
               -+oooooo+:                 Shell: zsh 5.9.2
             `/:-:++oooo+:                Terminal: kitty 0.51.1
            `/++++/+++++++:               Packages: 996 (pacman)
