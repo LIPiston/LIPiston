@@ -1,12 +1,7 @@
 ```console
-lipiston@archlinux ~ ❯ echo "你好，我是 LIPiston 👋"
+lipiston@archlinux ~ ❯ cat lipiston.md
 你好，我是 LIPiston 👋
 
-lipiston@archlinux ~ ❯ whoami
-lipiston
-
-lipiston@archlinux ~ ❯ cat lipiston.md
-I'm LIPiston
 - blog: https://lipiston.top/
 - English / 简体中文 / 繁體中文
 - 什么都不是很懂
